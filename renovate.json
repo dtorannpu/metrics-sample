@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "enabledManagers": ["gradle", "gradle-wrapper", "npm", "github-actions"],
+  "schedule": ["before 6am on monday"],
+  "timezone": "Asia/Tokyo",
+  "minimumReleaseAge": "7 days",
+  "assignees": ["dtorannpu"],
+  "packageRules": [
+    {
+      "groupName": "typespec-libs",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["@typespec/**"]
+    }
+  ]
+}
