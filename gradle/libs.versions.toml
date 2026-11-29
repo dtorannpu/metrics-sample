@@ -1,5 +1,5 @@
 [versions]
-jooq = "3.21.9"
+jooq = "3.21.10"
 kotest = "6.2.7"
 flyway = "13.12.2"
 kotlin = "2.4.10"
